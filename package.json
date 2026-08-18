@@ -1,0 +1,14 @@
+{
+  "name": "qsite",
+  "private": true,
+  "type": "module",
+  "description": "统一构建并部署多个子项目到 GitHub Pages",
+  "scripts": {
+    "build": "node scripts/deploy.mjs --no-push",
+    "deploy": "node scripts/deploy.mjs",
+    "setup:git": "node scripts/setup-git.mjs"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
