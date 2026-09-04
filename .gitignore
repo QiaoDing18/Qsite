@@ -5,3 +5,4 @@ dist/
 # 子项目是独立 git 仓库，根仓库不跟踪（避免 embedded repo 问题）
 QoDo/
 Qools/
+Qexas/

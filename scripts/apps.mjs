@@ -7,6 +7,7 @@ export const siteOrigin = 'https://qiaoding18.github.io';
 export const apps = [
   { name: 'qodo', dir: 'QoDo' },
   { name: 'qools', dir: 'Qools' },
+  { name: 'qexas', dir: 'Qexas' },
 ];
 
 // 访问根路径 https://qiaoding18.github.io/ 时默认重定向到哪个应用
